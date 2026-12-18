@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">Pagar.me</title>
+  <desc id="desc">Cartão grafite com chip e linhas metálicas.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#1a1b1c"/>
+      <stop offset=".014" stop-color="#bebbb4"/>
+      <stop offset=".05" stop-color="#444343"/>
+      <stop offset=".36" stop-color="#0d0e10"/>
+      <stop offset=".82" stop-color="#807e7d"/>
+      <stop offset=".968" stop-color="#28292a"/>
+      <stop offset=".99" stop-color="#cecbc6"/>
+      <stop offset="1" stop-color="#121315"/>
+    </linearGradient>
+    <linearGradient id="bevel" x2=".65" y2="1">
+      <stop stop-color="#fff8ed"/>
+      <stop offset=".32" stop-color="#aaa8a3"/>
+      <stop offset=".6" stop-color="#343537"/>
+      <stop offset=".87" stop-color="#0d0e10"/>
+      <stop offset=".95" stop-color="#777573"/>
+      <stop offset="1" stop-color="#191a1e"/>
+    </linearGradient>
+    <linearGradient id="graphite" x1=".04" y1="-.19" x2=".98" y2="1">
+      <stop stop-color="#171819"/>
+      <stop offset=".25" stop-color="#424243"/>
+      <stop offset=".43" stop-color="#252629"/>
+      <stop offset=".74" stop-color="#111215"/>
+      <stop offset="1" stop-color="#242527"/>
+    </linearGradient>
+    <radialGradient id="softbox" cx=".06" cy="-.05" r=".9">
+      <stop stop-color="#fff1d8" stop-opacity=".22"/>
+      <stop offset=".8" stop-color="#f3eff0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="foil" gradientUnits="userSpaceOnUse" x1="132" y1="291" x2="509" y2="2">
+      <stop stop-color="#7c7873" stop-opacity=".08"/>
+      <stop offset=".35" stop-color="#e3c9b1" stop-opacity=".52"/>
+      <stop offset=".55" stop-color="#888786" stop-opacity=".23"/>
+      <stop offset=".75" stop-color="#e7ddd4" stop-opacity=".81"/>
+      <stop offset=".99" stop-color="#bbb6af" stop-opacity=".23"/>
+    </linearGradient>
+    <linearGradient id="silver" x1=".1" y1="0" x2=".8" y2="1">
+      <stop stop-color="#b2adaa"/>
+      <stop offset=".25" stop-color="#fffffa"/>
+      <stop offset=".48" stop-color="#b8b3ae"/>
+      <stop offset=".76" stop-color="#e9e4dd"/>
+      <stop offset=".97" stop-color="#bcb9b4"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1=".15" x2="1" y2=".85">
+      <stop stop-color="#afa598"/>
+      <stop offset=".35" stop-color="#ece4ce"/>
+      <stop offset=".53" stop-color="#fff8e7"/>
+      <stop offset=".65" stop-color="#ebe0ce"/>
+      <stop offset=".83" stop-color="#b5a896"/>
+      <stop offset="1" stop-color="#d5c5b2"/>
+    </linearGradient>
+    <linearGradient id="red" x2=".36" y2="1">
+      <stop stop-color="#ff5539"/><stop offset="1" stop-color="#ec1f20"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".36" y2="1">
+      <stop stop-color="#ffca48"/><stop offset="1" stop-color="#ff9904"/>
+    </linearGradient>
+    <pattern id="brushed" patternUnits="userSpaceOnUse" width="7" height="7">
+      <path d="M0 1H7M0 3H7M0 6H7" stroke="#fff" opacity=".045" stroke-width=".7"/>
+      <path d="M0 2H7M0 5H7" stroke="#000" opacity=".08" stroke-width=".8"/>
+    </pattern>
+    <clipPath id="plastic"><rect width="548" height="344" rx="28"/></clipPath>
+    <path id="ripple" d="M112 410C75 235 221 225 240 148S222 -91 473 -106S782 169 737 294"/>
+    <g id="lines">
+      <use xlink:href="#ripple"/>
+      <use xlink:href="#ripple" transform="translate(6 1.3)"/>
+      <use xlink:href="#ripple" transform="translate(12 2.6)"/>
+      <use xlink:href="#ripple" transform="translate(18 3.9)"/>
+      <use xlink:href="#ripple" transform="translate(24 5.2)"/>
+      <use xlink:href="#ripple" transform="translate(30 6.5)"/>
+      <use xlink:href="#ripple" transform="translate(36 7.8)"/>
+      <use xlink:href="#ripple" transform="translate(42 9.1)"/>
+    </g>
+    <g id="waves">
+      <use xlink:href="#lines"/>
+      <use xlink:href="#lines" transform="translate(48 10.4)"/>
+      <use xlink:href="#lines" transform="translate(96 20.8)"/>
+      <use xlink:href="#lines" transform="translate(144 31.2)"/>
+      <use xlink:href="#lines" transform="translate(192 41.6)"/>
+      <use xlink:href="#lines" transform="translate(240 52)"/>
+      <use xlink:href="#lines" transform="translate(288 62.4)"/>
+      <use xlink:href="#lines" transform="translate(336 72.8)"/>
+    </g>
+  </defs>
+  <!-- Floating graphite card -->
+  <g transform="translate(547 255) rotate(13 274 172)">
+    <rect y="6" width="548" height="345" rx="29" fill="url(#edge)"/>
+    <rect x="-1" y="-1" width="550" height="347" rx="29" fill="url(#bevel)"/>
+    <g clip-path="url(#plastic)">
+      <rect width="548" height="344" fill="url(#graphite)"/>
+      <rect width="548" height="344" fill="url(#softbox)"/>
+      <rect width="548" height="344" fill="url(#brushed)"/>
+      <g fill="none" stroke="url(#foil)" stroke-width="1.25">
+        <use xlink:href="#waves"/>
+        <use xlink:href="#waves" transform="translate(483 -86) rotate(63 228 195)" opacity=".55"/>
+      </g>
+      <rect x="1" y="1" width="546" height="342" rx="27" stroke="#fff" stroke-opacity=".15" fill="none"/>
+    </g>
+    <g transform="translate(45 103)">
+      <rect x="-1.5" y="-1.5" width="77" height="61" rx="12" fill="#222325" stroke="#747372" stroke-width="1.2"/>
+      <rect width="74" height="58" rx="10.5" fill="url(#chip)" stroke="#e9e0cd" stroke-width="1"/>
+      <path d="M0 17H19L26 9H48L55 17H74M19 17V40L26 49H48L55 40V17M19 40H0M55 40H74M0 29H19M55 29H74M26 9V0M48 9V0M26 49V58M48 49V58M26 9L34 19V38L26 49M48 9L40 19V38L48 49" stroke="#605c56" stroke-width="1.3" opacity=".86" fill="none"/>
+      <rect width="74" height="58" rx="10.5" fill="url(#brushed)"/>
+    </g>
+    <path d="M139 125Q144 132 139 139M146 120Q154 132 146 144M153 115Q165 132 153 149M161 110Q176 132 161 154" stroke="#f5f0e9" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+    <g transform="translate(45 275)" fill="#e5e3e0">
+      <circle r="4"/><circle cx="16" r="4"/><circle cx="32" r="4"/><circle cx="48" r="4"/>
+      <text x="72" y="10" font-family="Consolas, monospace" font-size="31" letter-spacing="4" fill="url(#silver)">4242</text>
+    </g>
+    <g transform="translate(461 276)">
+      <circle cx="-19" r="32" fill="url(#red)"/>
+      <circle cx="19" r="32" fill="url(#gold)"/>
+      <path d="M0 -25.75A32 32 0 0 1 0 25.75A32 32 0 0 1 0 -25.75" fill="#ff6a19"/>
+    </g>
+  </g>
+</svg>
