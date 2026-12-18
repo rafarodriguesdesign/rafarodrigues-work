@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Rafa Rodrigues, UX leader at Mercado Pago. Product design for small businesses at Stone, BizCapital, Transfero and Pagar.me.">
+  <title>Rafa Rodrigues — Leading UX @Mercado Pago</title>
+  <link rel="canonical" href="https://rafarodrigues.work/">
+  <meta property="og:url" content="https://rafarodrigues.work/">
+  <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/instrument.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:,">
+  <script defer src="copy.js"></script>
+  <script defer src="preview.js"></script>
+</head>
+<body>
+  <!-- Clip the terminal to its housing and receipt while keeping the source photo intact. -->
+  <svg class="art-defs" width="0" height="0" aria-hidden="true">
+    <defs>
+      <clipPath id="terminal-outline" clipPathUnits="objectBoundingBox">
+        <path transform="scale(0.0006906077348066298 0.0009208103130755065)" d="M724 150Q767 21 805 20L1071 50C1100 55 1101 114 1084 156L1012 148 1010 158 1068 165C1120 174 1144 214 1140 293Q1135 398 1062 463C1021 498 1012 504 989 565L802 1003Q781 1064 716 1059L400 988C367 980 351 955 342 921Q331 889 352 839L608 270Q632 226 686 173Q706 154 724 150Z"/>
+      </clipPath>
+      <!-- Inline so the checkout lettering shares the page's variable font. -->
+      <symbol id="checkout" viewBox="0 0 1200 900">
+        <defs>
+          <linearGradient id="checkout-lit" x2=".54" y2="1">
+            <stop stop-color="#fff"/>
+            <stop offset=".58" stop-color="#fff"/>
+            <stop offset="1" stop-color="#fffaf6"/>
+          </linearGradient>
+          <linearGradient id="checkout-action" x2="1" y2=".35">
+            <stop stop-color="#c3f477"/>
+            <stop offset="1" stop-color="#a5ed53"/>
+          </linearGradient>
+          <filter id="checkout-soft" x="-60%" width="220%" y="-80%" height="260%" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="31"/>
+          </filter>
+          <filter id="checkout-close" x="-50%" width="200%" y="-50%" height="200%" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="9"/>
+          </filter>
+          <g id="checkout-digits">
+            <circle r="3.2"/><circle cx="12" r="3.2"/><circle cx="24" r="3.2"/><circle cx="36" r="3.2"/>
+          </g>
+        </defs>
+        <g transform="translate(144 89) rotate(-5 301 361)" letter-spacing="normal" fill="#202332">
+          <rect x="22" y="52" width="602" height="722" rx="39" fill="#282527" opacity=".19" filter="url(#checkout-soft)"/>
+          <rect x="8" y="16" width="602" height="722" rx="36" fill="#252321" opacity=".09" filter="url(#checkout-close)"/>
+          <rect y="6" width="602" height="722" rx="36" fill="#e5e4e2"/>
+          <rect width="602" height="722" rx="36" fill="url(#checkout-lit)" stroke="#fff" stroke-width="2"/>
+
+          <!-- Lettering -->
+          <g transform="translate(47 41) scale(1.14)" fill="none" stroke="#21223a" stroke-width="5.8">
+            <path d="M3 3V34M52 3V25M80 3V22Q80 34 69.8 34Q63.4 34 60.5 30.3M108 3V25M117.5 3V25M117.5 14Q117.5 5 128 5"/>
+            <circle cx="13" cy="14" r="10"/>
+            <circle cx="42" cy="14" r="10"/>
+            <circle cx="70" cy="14" r="10"/>
+            <circle cx="98" cy="14" r="10"/>
+            <circle cx="134" cy="22" r="3.7" fill="#86d742" stroke="none"/>
+            <path d="M146 3V25M146 13C146 1 162 1 162 13V25M162 13C162 1 178 1 178 13V25M203.5 20.2C197 27.5 185 24.3 185 14C185 1 204 0 204 14H186"/>
+          </g>
+          <g transform="translate(386 45)" fill="none" stroke="#595f6d" stroke-width="2.1">
+            <rect x="1" y="9" width="17" height="14" rx="3.5"/>
+            <path d="M4 9V6A5.5 5.5 0 0 1 15 6V9M9.5 14V18"/>
+          </g>
+          <text x="416" y="65" font-size="18" font-weight="500" fill="#595f6d">Checkout seguro</text>
+          <path d="M0 108H602" stroke="#e6e6eb" stroke-width="2"/>
+          <text x="46" y="159" fill="#696c7a" font-size="21">Total a pagar</text>
+          <text x="44" y="218" font-weight="700" font-size="56" letter-spacing="-2.9">R$ 249,90</text>
+          <g font-weight="600" font-size="20">
+            <rect x="46" y="252" width="247" height="62" rx="14" fill="#f2fce9" stroke="#81c943" stroke-width="2.4"/>
+            <g transform="translate(32)" stroke="#243924" stroke-width="2.5" fill="none">
+              <rect x="75" y="273" width="29" height="21" rx="4"/>
+              <path d="M75 280H104M80 288H88"/>
+            </g>
+            <text x="149" y="290">Cartão</text>
+            <rect x="309" y="252" width="247" height="62" rx="14" fill="#fff" stroke="#e4e5eb" stroke-width="2"/>
+            <path d="M372 273V293M377 273V293M381 273V293M388 273V293M394 273V293" stroke="#585a67" stroke-width="2.5"/>
+            <text x="409" y="290">Boleto</text>
+          </g>
+          <g fill="#40424f" font-size="20" font-weight="500">
+            <text x="46" y="369">Número do cartão</text>
+            <text x="46" y="496">Validade</text>
+            <text x="309" y="496">CVV</text>
+          </g>
+          <g stroke="#dedfe5" stroke-width="2" fill="#fff">
+            <rect x="46" y="385" width="510" height="65" rx="12"/>
+            <rect x="46" y="512" width="245" height="65" rx="12"/>
+            <rect x="309" y="512" width="247" height="65" rx="12"/>
+          </g>
+          <use href="#checkout-digits" x="72" y="418"/>
+          <use href="#checkout-digits" x="133" y="418"/>
+          <use href="#checkout-digits" x="194" y="418"/>
+          <text x="250" y="426" font-size="23" letter-spacing="1.5">4242</text>
+          <text x="69" y="553" font-size="23" letter-spacing="1">08 / 30</text>
+          <g transform="translate(335 544)"><circle r="3.4"/><circle cx="12" r="3.4"/><circle cx="24" r="3.4"/></g>
+          <g transform="translate(518 544)" stroke="#94959d" stroke-width="2" fill="none">
+            <circle r="10.5"/><path d="M-3.5 -3A3.5 3.5 0 1 1 1.2 .4Q0 1 0 3M0 5V7"/>
+          </g>
+          <rect x="46" y="615" width="510" height="70" rx="14" fill="url(#checkout-action)"/>
+          <text x="301" y="659" font-weight="700" font-size="24" text-anchor="middle" letter-spacing="-.65">Pagar agora</text>
+          <path d="M502 650H526M517 641L526 650L517 659" fill="none" stroke="#212231" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+  <template id="pagar-me-motion">
+    <span class="credit"><img alt="" src="assets/card.svg" width="1200" height="900"></span>
+  </template>
+  <header>
+    <a class="identity" href="#work" data-to="work">Rafa <span>Rodrigues</span></a>
+    <nav>
+      <a href="#work" data-to="work"><i data-icon="work"></i><span data-t="work"></span></a>
+      <a href="#side" data-to="side"><i data-icon="side"></i><span data-t="side"></span></a>
+      <a href="#about" data-to="about"><i data-icon="person"></i><span data-t="about"></span></a>
+    </nav>
+    <div class="tools">
+      <div class="language">
+        <button id="locale" aria-controls="languages" aria-expanded="false"><span>EN</span><i data-icon="down"></i></button>
+        <div id="languages" hidden>
+          <button lang="en" data-lang="en">English</button>
+          <button lang="pt-BR" data-lang="pt-br">Português (BR)</button>
+          <button lang="es" data-lang="es">Español</button>
+        </div>
+      </div>
+      <button id="theme" class="mini"></button>
+    </div>
+  </header>
+  <main tabindex="-1">
+    <div id="home">
+      <section class="intro">
+        <p class="availability"><i class="live" aria-hidden="true"></i><span data-t="available"></span></p>
+        <h1><span class="line"><span data-t="lead"></span></span> <span class="line"><span><span data-t="tail"></span> <em data-t="em"></em></span></span></h1>
+        <p class="proof" data-t="proof"></p>
+        <div class="contact-block">
+          <a href="#contact" class="cta" data-to="contact"><span data-t="talk"></span><i data-icon="out"></i></a>
+        </div>
+        <p class="role"><img src="assets/mp-icon.svg" width="25" height="18" alt=""><span data-t="at"></span> <strong>@Mercado Pago</strong></p>
+      </section>
+      <section class="portfolio" aria-labelledby="sel">
+        <h2 id="sel" class="sr" data-t="selected"></h2>
+        <div class="bar">
+          <section class="brands" aria-labelledby="previous-employers">
+            <h2 id="previous-employers" data-t="prev"></h2>
+            <ul id="employers"></ul>
+          </section>
+          <div class="views" hidden>
+            <button data-view="gallery"><i data-icon="grid"></i><span data-t="grid"></span></button>
+            <button data-view="focus"><i data-icon="focus"></i><span data-t="focus"></span></button>
+          </div>
+        </div>
+        <div class="cases" aria-live="polite"></div>
+        <div class="controls">
+          <button class="mini" id="prev"><i data-icon="arrow"></i></button>
+          <div class="thumbs"></div>
+          <button class="mini" id="next"><i data-icon="arrow"></i></button>
+        </div>
+      </section>
+    </div>
+    <article id="page" hidden></article>
+  </main>
+</body>
+</html>
