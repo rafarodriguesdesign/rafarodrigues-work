@@ -13,7 +13,7 @@ const copy = {
   em: ["delight", "encanto", "sorprender"],
   back: ["All work", "Todos os trabalhos", "Todos los trabajos"],
   bio: ["I’m a designer and entrepreneur based in Brazil. I lead design teams and still work hands-on, from the first sketch to launch.", "Sou designer e empreendedor no Brasil. Lidero times de design e continuo desenhando, do primeiro rascunho ao lançamento.", "Soy diseñador y emprendedor en Brasil. Lidero equipos de diseño y sigo diseñando, desde el primer boceto hasta el lanzamiento."],
-  available: ["Open to Head and Director of Product Design roles", "Busco posições de Head ou Diretor de Design de Produto", "Busco puestos de Head o Director de Diseño de Producto"],
+  available: ["Open to relocate and talk about new adventures.", "Busco posições de Head ou Diretor de Design de Produto", "Busco puestos de Head o Director de Diseño de Producto"],
   selected: ["Selected work", "Trabalhos selecionados", "Trabajos destacados"],
   grid: ["Gallery", "Galeria", "Galería"],
   focus: ["Focus", "Foco", "Enfoque"],
